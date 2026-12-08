@@ -1,6 +1,35 @@
 {
   "snapshots": [
     {
+      "at": "2026-12-08T04:23:35.071Z",
+      "clusters": [
+        {
+          "id": "llm-evaluation-regression",
+          "count": 31,
+          "score": 90,
+          "confidence": "high"
+        },
+        {
+          "id": "ai-agent-ops",
+          "count": 55,
+          "score": 90,
+          "confidence": "high"
+        },
+        {
+          "id": "auth-sso-integration-debugging",
+          "count": 50,
+          "score": 90,
+          "confidence": "high"
+        },
+        {
+          "id": "usage-billing-operations",
+          "count": 41,
+          "score": 90,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
       "at": "2026-12-01T05:47:18.739Z",
       "clusters": [
         {
