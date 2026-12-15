@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T04:23:35.071Z",
+  "generatedAt": "2026-12-15T12:00:18.770Z",
   "cadence": "weekly",
   "summary": {
     "opportunityCount": 4,
@@ -16,106 +16,106 @@
       "ok": true,
       "skipped": false,
       "itemCount": 13,
-      "fetchedAt": "2026-12-08T04:23:35.337Z",
-      "startedAt": "2026-12-08T04:23:35.077Z"
+      "fetchedAt": "2026-12-15T12:00:18.874Z",
+      "startedAt": "2026-12-15T12:00:18.777Z"
     },
     {
       "source": "Echo Sources",
       "ok": true,
       "skipped": false,
       "itemCount": 119,
-      "fetchedAt": "2026-12-08T04:23:36.678Z",
-      "startedAt": "2026-12-08T04:23:35.077Z"
+      "fetchedAt": "2026-12-15T12:00:30.822Z",
+      "startedAt": "2026-12-15T12:00:18.778Z"
     },
     {
       "source": "Hacker News",
       "ok": true,
       "skipped": false,
       "itemCount": 80,
-      "fetchedAt": "2026-12-08T04:23:35.904Z",
-      "startedAt": "2026-12-08T04:23:35.077Z"
+      "fetchedAt": "2026-12-15T12:00:19.563Z",
+      "startedAt": "2026-12-15T12:00:18.778Z"
     },
     {
       "source": "Reddit",
       "ok": false,
       "skipped": false,
       "itemCount": 0,
-      "fetchedAt": "2026-12-08T04:23:35.485Z",
-      "startedAt": "2026-12-08T04:23:35.311Z",
+      "fetchedAt": "2026-12-15T12:00:19.075Z",
+      "startedAt": "2026-12-15T12:00:18.846Z",
       "error": "404 Not Found"
     },
     {
       "source": "GitHub Issues",
       "ok": true,
       "skipped": false,
-      "itemCount": 116,
-      "fetchedAt": "2026-12-08T04:23:37.009Z",
-      "startedAt": "2026-12-08T04:23:35.316Z"
+      "itemCount": 118,
+      "fetchedAt": "2026-12-15T12:00:20.683Z",
+      "startedAt": "2026-12-15T12:00:18.852Z"
     },
     {
       "source": "npm",
       "ok": true,
       "skipped": false,
       "itemCount": 160,
-      "fetchedAt": "2026-12-08T04:23:35.927Z",
-      "startedAt": "2026-12-08T04:23:35.321Z"
+      "fetchedAt": "2026-12-15T12:00:19.359Z",
+      "startedAt": "2026-12-15T12:00:18.858Z"
     },
     {
       "source": "PyPI",
       "ok": true,
       "skipped": false,
       "itemCount": 100,
-      "fetchedAt": "2026-12-08T04:23:35.684Z",
-      "startedAt": "2026-12-08T04:23:35.326Z"
+      "fetchedAt": "2026-12-15T12:00:19.124Z",
+      "startedAt": "2026-12-15T12:00:18.863Z"
     },
     {
       "source": "GitHub Trending",
       "ok": true,
       "skipped": false,
-      "itemCount": 14,
-      "fetchedAt": "2026-12-08T04:23:36.689Z",
-      "startedAt": "2026-12-08T04:23:35.326Z"
+      "itemCount": 17,
+      "fetchedAt": "2026-12-15T12:00:19.210Z",
+      "startedAt": "2026-12-15T12:00:18.864Z"
     },
     {
       "source": "GDELT",
       "ok": false,
       "skipped": false,
       "itemCount": 0,
-      "fetchedAt": "2026-12-08T04:23:45.802Z",
-      "startedAt": "2026-12-08T04:23:35.327Z",
-      "error": "429 Too Many Requests"
+      "fetchedAt": "2026-12-15T12:00:29.340Z",
+      "startedAt": "2026-12-15T12:00:18.865Z",
+      "error": "fetch failed"
     },
     {
       "source": "OWID",
       "ok": true,
       "skipped": false,
       "itemCount": 4,
-      "fetchedAt": "2026-12-08T04:23:35.865Z",
-      "startedAt": "2026-12-08T04:23:35.328Z"
+      "fetchedAt": "2026-12-15T12:00:19.204Z",
+      "startedAt": "2026-12-15T12:00:18.867Z"
     },
     {
       "source": "World Bank",
       "ok": true,
       "skipped": false,
       "itemCount": 4,
-      "fetchedAt": "2026-12-08T04:23:36.146Z",
-      "startedAt": "2026-12-08T04:23:35.329Z"
+      "fetchedAt": "2026-12-15T12:00:19.657Z",
+      "startedAt": "2026-12-15T12:00:18.868Z"
     },
     {
       "source": "BLS",
       "ok": true,
       "skipped": false,
       "itemCount": 6,
-      "fetchedAt": "2026-12-08T04:23:35.812Z",
-      "startedAt": "2026-12-08T04:23:35.330Z"
+      "fetchedAt": "2026-12-15T12:00:19.548Z",
+      "startedAt": "2026-12-15T12:00:18.869Z"
     },
     {
       "source": "FRED",
       "ok": true,
       "skipped": false,
       "itemCount": 6,
-      "fetchedAt": "2026-12-08T04:23:35.962Z",
-      "startedAt": "2026-12-08T04:23:35.331Z"
+      "fetchedAt": "2026-12-15T12:00:25.860Z",
+      "startedAt": "2026-12-15T12:00:18.871Z"
     }
   ],
   "opportunities": [
@@ -139,30 +139,46 @@
         "nicheSpecificity": 8,
         "macro": 7
       },
-      "mentionCount": 31,
-      "sourceCount": 6,
-      "whyNow": "31 current evidence items versus prior peak 44 across 6 source types, including 10 pain signals and 6 spend signals.",
+      "mentionCount": 34,
+      "sourceCount": 8,
+      "whyNow": "34 current evidence items versus prior peak 44 across 8 source types, including 12 pain signals and 8 spend signals.",
       "evidence": [
+        {
+          "source": "Hacker News",
+          "sourceType": "discussion",
+          "evidenceType": "pain",
+          "title": "Show HN: Grad – open-source post-training stack for developers",
+          "url": "https://github.com/gradiated/grad",
+          "publishedAt": "2026-12-14T17:25:06.000Z",
+          "metrics": {
+            "score": 202,
+            "comments": 22,
+            "rank": 32
+          },
+          "painTerms": [
+            "difficult",
+            "hard"
+          ],
+          "spendTerms": [
+            "customer"
+          ]
+        },
         {
           "source": "GitHub Issues",
           "sourceType": "developer-pain",
           "evidenceType": "pain",
-          "title": "[Feature] - Evaluate evidence selection and digest handoff before any model routing",
-          "url": "https://github.com/cgfixit/CG-agent-harness/issues/875",
-          "publishedAt": "2026-11-14T14:46:09Z",
+          "title": "[Feature] Answer-quality evaluation for ASK: compare generation LLMs on top of retrieval",
+          "url": "https://github.com/jinwoo1125/ragsql/issues/55",
+          "publishedAt": "2026-12-15T03:04:29Z",
           "metrics": {
-            "comments": 18,
+            "comments": 0,
             "score": 1
           },
           "painTerms": [
-            "difficult",
-            "mess",
-            "missing"
+            "hard",
+            "problem"
           ],
-          "spendTerms": [
-            "budget",
-            "subscription"
-          ]
+          "spendTerms": []
         },
         {
           "source": "Manual X Seed",
@@ -185,10 +201,10 @@
           "evidenceType": "adoption",
           "title": "@farryq/evaldiff",
           "url": "https://www.npmjs.com/package/@farryq/evaldiff",
-          "publishedAt": "2026-12-07T22:20:14.360Z",
+          "publishedAt": "2026-12-15T11:40:04.870Z",
           "metrics": {
             "search": "llm eval",
-            "score": 13821
+            "score": 16171
           },
           "painTerms": [
             "broken"
@@ -199,12 +215,12 @@
           "source": "npm",
           "sourceType": "package",
           "evidenceType": "adoption",
-          "title": "promptfoo",
-          "url": "https://www.npmjs.com/package/promptfoo",
-          "publishedAt": "2026-12-02T23:17:04.764Z",
+          "title": "evaldiff-gate",
+          "url": "https://www.npmjs.com/package/evaldiff-gate",
+          "publishedAt": "2026-12-15T01:42:46.141Z",
           "metrics": {
             "search": "llm eval",
-            "score": 69087
+            "score": 12126
           },
           "painTerms": [],
           "spendTerms": []
@@ -213,12 +229,12 @@
           "source": "npm",
           "sourceType": "package",
           "evidenceType": "adoption",
-          "title": "@agentskit/eval",
-          "url": "https://www.npmjs.com/package/@agentskit/eval",
-          "publishedAt": "2026-11-15T19:56:26.438Z",
+          "title": "promptfoo",
+          "url": "https://www.npmjs.com/package/promptfoo",
+          "publishedAt": "2026-12-13T08:01:42.022Z",
           "metrics": {
             "search": "llm eval",
-            "score": 9669
+            "score": 68284
           },
           "painTerms": [],
           "spendTerms": []
@@ -229,10 +245,40 @@
           "evidenceType": "adoption",
           "title": "evalproof",
           "url": "https://www.npmjs.com/package/evalproof",
-          "publishedAt": "2026-11-15T13:52:07.685Z",
+          "publishedAt": "2026-12-12T03:32:29.260Z",
           "metrics": {
             "search": "llm eval",
-            "score": 11984
+            "score": 11992
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@adamblansett/llm-eval-toolkit",
+          "url": "https://www.npmjs.com/package/@adamblansett/llm-eval-toolkit",
+          "publishedAt": "2026-12-07T01:13:34.704Z",
+          "metrics": {
+            "search": "llm eval",
+            "score": 11145
+          },
+          "painTerms": [],
+          "spendTerms": [
+            "contract"
+          ]
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@agentskit/eval",
+          "url": "https://www.npmjs.com/package/@agentskit/eval",
+          "publishedAt": "2026-11-15T19:56:26.438Z",
+          "metrics": {
+            "search": "llm eval",
+            "score": 9386
           },
           "painTerms": [],
           "spendTerms": []
@@ -246,49 +292,7 @@
           "publishedAt": "2026-10-27T20:15:31.482Z",
           "metrics": {
             "search": "llm eval",
-            "score": 15040
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "@amitshrivastava/ai-eval",
-          "url": "https://www.npmjs.com/package/@amitshrivastava/ai-eval",
-          "publishedAt": "2026-09-14T13:58:45.614Z",
-          "metrics": {
-            "search": "llm eval",
-            "score": 10444
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "judge-dredd",
-          "url": "https://www.npmjs.com/package/judge-dredd",
-          "publishedAt": "2026-08-29T22:51:11.314Z",
-          "metrics": {
-            "search": "llm eval",
-            "score": 10830
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "muteval",
-          "url": "https://www.npmjs.com/package/muteval",
-          "publishedAt": "2026-07-24T15:39:45.975Z",
-          "metrics": {
-            "search": "llm eval",
-            "score": 8612
+            "score": 14131
           },
           "painTerms": [],
           "spendTerms": []
@@ -296,24 +300,23 @@
       ],
       "spendSignals": [
         {
-          "source": "GitHub Issues",
-          "sourceType": "developer-pain",
+          "source": "Hacker News",
+          "sourceType": "discussion",
           "evidenceType": "pain",
-          "title": "[Feature] - Evaluate evidence selection and digest handoff before any model routing",
-          "url": "https://github.com/cgfixit/CG-agent-harness/issues/875",
-          "publishedAt": "2026-11-14T14:46:09Z",
+          "title": "Show HN: Grad – open-source post-training stack for developers",
+          "url": "https://github.com/gradiated/grad",
+          "publishedAt": "2026-12-14T17:25:06.000Z",
           "metrics": {
-            "comments": 18,
-            "score": 1
+            "score": 202,
+            "comments": 22,
+            "rank": 32
           },
           "painTerms": [
             "difficult",
-            "mess",
-            "missing"
+            "hard"
           ],
           "spendTerms": [
-            "budget",
-            "subscription"
+            "customer"
           ]
         },
         {
@@ -322,10 +325,10 @@
           "evidenceType": "adoption",
           "title": "@farryq/evaldiff",
           "url": "https://www.npmjs.com/package/@farryq/evaldiff",
-          "publishedAt": "2026-12-07T22:20:14.360Z",
+          "publishedAt": "2026-12-15T11:40:04.870Z",
           "metrics": {
             "search": "llm eval",
-            "score": 13821
+            "score": 16171
           },
           "painTerms": [
             "broken"
@@ -336,12 +339,12 @@
           "source": "npm",
           "sourceType": "package",
           "evidenceType": "adoption",
-          "title": "promptfoo",
-          "url": "https://www.npmjs.com/package/promptfoo",
-          "publishedAt": "2026-12-02T23:17:04.764Z",
+          "title": "evaldiff-gate",
+          "url": "https://www.npmjs.com/package/evaldiff-gate",
+          "publishedAt": "2026-12-15T01:42:46.141Z",
           "metrics": {
             "search": "llm eval",
-            "score": 69087
+            "score": 12126
           },
           "painTerms": [],
           "spendTerms": []
@@ -350,12 +353,12 @@
           "source": "npm",
           "sourceType": "package",
           "evidenceType": "adoption",
-          "title": "@agentskit/eval",
-          "url": "https://www.npmjs.com/package/@agentskit/eval",
-          "publishedAt": "2026-11-15T19:56:26.438Z",
+          "title": "promptfoo",
+          "url": "https://www.npmjs.com/package/promptfoo",
+          "publishedAt": "2026-12-13T08:01:42.022Z",
           "metrics": {
             "search": "llm eval",
-            "score": 9669
+            "score": 68284
           },
           "painTerms": [],
           "spendTerms": []
@@ -366,10 +369,40 @@
           "evidenceType": "adoption",
           "title": "evalproof",
           "url": "https://www.npmjs.com/package/evalproof",
-          "publishedAt": "2026-11-15T13:52:07.685Z",
+          "publishedAt": "2026-12-12T03:32:29.260Z",
           "metrics": {
             "search": "llm eval",
-            "score": 11984
+            "score": 11992
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@adamblansett/llm-eval-toolkit",
+          "url": "https://www.npmjs.com/package/@adamblansett/llm-eval-toolkit",
+          "publishedAt": "2026-12-07T01:13:34.704Z",
+          "metrics": {
+            "search": "llm eval",
+            "score": 11145
+          },
+          "painTerms": [],
+          "spendTerms": [
+            "contract"
+          ]
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@agentskit/eval",
+          "url": "https://www.npmjs.com/package/@agentskit/eval",
+          "publishedAt": "2026-11-15T19:56:26.438Z",
+          "metrics": {
+            "search": "llm eval",
+            "score": 9386
           },
           "painTerms": [],
           "spendTerms": []
@@ -383,7 +416,7 @@
           "publishedAt": "2026-10-27T20:15:31.482Z",
           "metrics": {
             "search": "llm eval",
-            "score": 15040
+            "score": 14131
           },
           "painTerms": [],
           "spendTerms": []
@@ -397,7 +430,7 @@
           "publishedAt": "2026-09-14T13:58:45.614Z",
           "metrics": {
             "search": "llm eval",
-            "score": 10444
+            "score": 10526
           },
           "painTerms": [],
           "spendTerms": []
@@ -411,35 +444,7 @@
           "publishedAt": "2026-08-29T22:51:11.314Z",
           "metrics": {
             "search": "llm eval",
-            "score": 10830
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "muteval",
-          "url": "https://www.npmjs.com/package/muteval",
-          "publishedAt": "2026-07-24T15:39:45.975Z",
-          "metrics": {
-            "search": "llm eval",
-            "score": 8612
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "convex-evalbench",
-          "url": "https://www.npmjs.com/package/convex-evalbench",
-          "publishedAt": "2026-07-07T06:34:43.742Z",
-          "metrics": {
-            "search": "llm eval",
-            "score": 43553
+            "score": 11829
           },
           "painTerms": [],
           "spendTerms": []
@@ -452,9 +457,9 @@
           "evidenceType": "macro",
           "title": "Initial unemployment claims",
           "url": "https://fred.stlouisfed.org/series/ICSA",
-          "publishedAt": "2026-11-28T00:00:00.000Z",
+          "publishedAt": "2026-12-05T00:00:00.000Z",
           "metrics": {
-            "value": 181000
+            "value": 193000
           },
           "painTerms": [],
           "spendTerms": []
@@ -465,9 +470,9 @@
           "evidenceType": "macro",
           "title": "Initial unemployment claims",
           "url": "https://fred.stlouisfed.org/series/ICSA",
-          "publishedAt": "2026-11-21T00:00:00.000Z",
+          "publishedAt": "2026-11-28T00:00:00.000Z",
           "metrics": {
-            "value": 191000
+            "value": 181000
           },
           "painTerms": [],
           "spendTerms": []
@@ -481,11 +486,11 @@
       "sparkline": [
         44,
         46,
-        30,
-        44,
-        56,
         31,
-        39
+        45,
+        59,
+        34,
+        42
       ]
     },
     {
@@ -508,28 +513,45 @@
         "nicheSpecificity": 8,
         "macro": 7
       },
-      "mentionCount": 55,
-      "sourceCount": 5,
-      "whyNow": "55 current evidence items versus prior peak 92 across 5 source types, including 13 pain signals and 12 spend signals.",
+      "mentionCount": 48,
+      "sourceCount": 6,
+      "whyNow": "48 current evidence items versus prior peak 92 across 6 source types, including 12 pain signals and 8 spend signals.",
       "evidence": [
         {
           "source": "GitHub Issues",
           "sourceType": "developer-pain",
-          "evidenceType": "pain",
-          "title": "Submit Remote MCP Server: Earnstile (com.earnstile/earnstile)",
-          "url": "https://github.com/chatmcp/mcpso/issues/8828",
-          "publishedAt": "2026-12-04T07:50:39Z",
+          "evidenceType": "spend",
+          "title": "MCP Server Onboarding Request",
+          "url": "https://github.com/Azure/mcp-center/issues/4",
+          "publishedAt": "2025-07-25T23:07:36Z",
           "metrics": {
-            "comments": 0,
+            "comments": 293,
             "score": 1
           },
           "painTerms": [],
           "spendTerms": [
-            "customer",
-            "paid",
-            "pay",
-            "pricing"
+            "customer"
           ]
+        },
+        {
+          "source": "GitHub Issues",
+          "sourceType": "developer-pain",
+          "evidenceType": "pain",
+          "title": "DSH Main: the GraphTraj MCP server does not inherit DSH's environment (worker `api_key_env` is missing); a logged-in pi provider is also not usable by a pi worker connection",
+          "url": "https://github.com/LUOXIAO92/graphtraj/issues/659",
+          "publishedAt": "2026-12-15T11:59:20Z",
+          "metrics": {
+            "comments": 0,
+            "score": 1
+          },
+          "painTerms": [
+            "bug",
+            "manual",
+            "mess",
+            "missing",
+            "workaround"
+          ],
+          "spendTerms": []
         },
         {
           "source": "Manual Signal",
@@ -561,12 +583,54 @@
           "source": "npm",
           "sourceType": "package",
           "evidenceType": "adoption",
-          "title": "@meiti/healer",
-          "url": "https://www.npmjs.com/package/@meiti/healer",
-          "publishedAt": "2026-12-07T23:56:30.569Z",
+          "title": "browser-ext-agent",
+          "url": "https://www.npmjs.com/package/browser-ext-agent",
+          "publishedAt": "2026-12-15T06:40:11.846Z",
           "metrics": {
             "search": "mcp agent",
-            "score": 13205
+            "score": 13468
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@adaptivemcp/agent",
+          "url": "https://www.npmjs.com/package/@adaptivemcp/agent",
+          "publishedAt": "2026-12-15T04:47:34.886Z",
+          "metrics": {
+            "search": "mcp agent",
+            "score": 13559
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@mcp-use/agent",
+          "url": "https://www.npmjs.com/package/@mcp-use/agent",
+          "publishedAt": "2026-12-14T18:48:08.234Z",
+          "metrics": {
+            "search": "mcp agent",
+            "score": 15133
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "mcp-local-rag",
+          "url": "https://www.npmjs.com/package/mcp-local-rag",
+          "publishedAt": "2026-12-12T01:27:32.141Z",
+          "metrics": {
+            "search": "rag",
+            "score": 26737
           },
           "painTerms": [],
           "spendTerms": []
@@ -580,7 +644,7 @@
           "publishedAt": "2026-12-07T17:33:09.301Z",
           "metrics": {
             "search": "mcp agent",
-            "score": 18300
+            "score": 18012
           },
           "painTerms": [],
           "spendTerms": []
@@ -594,63 +658,7 @@
           "publishedAt": "2026-12-07T14:15:12.801Z",
           "metrics": {
             "search": "mcp agent",
-            "score": 15199
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "@anusornneal/chat-relay",
-          "url": "https://www.npmjs.com/package/@anusornneal/chat-relay",
-          "publishedAt": "2026-12-07T13:36:43.525Z",
-          "metrics": {
-            "search": "mcp agent",
-            "score": 13385
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "mcp-local-rag",
-          "url": "https://www.npmjs.com/package/mcp-local-rag",
-          "publishedAt": "2026-12-07T09:29:17.681Z",
-          "metrics": {
-            "search": "rag",
-            "score": 26687
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "@mcp-use/agent",
-          "url": "https://www.npmjs.com/package/@mcp-use/agent",
-          "publishedAt": "2026-12-03T00:08:53.612Z",
-          "metrics": {
-            "search": "mcp agent",
-            "score": 14847
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "keenetic-mcp",
-          "url": "https://www.npmjs.com/package/keenetic-mcp",
-          "publishedAt": "2026-11-27T21:48:20.091Z",
-          "metrics": {
-            "search": "mcp agent",
-            "score": 14910
+            "score": 15056
           },
           "painTerms": [],
           "spendTerms": []
@@ -660,32 +668,71 @@
         {
           "source": "GitHub Issues",
           "sourceType": "developer-pain",
-          "evidenceType": "pain",
-          "title": "Submit Remote MCP Server: Earnstile (com.earnstile/earnstile)",
-          "url": "https://github.com/chatmcp/mcpso/issues/8828",
-          "publishedAt": "2026-12-04T07:50:39Z",
+          "evidenceType": "spend",
+          "title": "MCP Server Onboarding Request",
+          "url": "https://github.com/Azure/mcp-center/issues/4",
+          "publishedAt": "2025-07-25T23:07:36Z",
           "metrics": {
-            "comments": 0,
+            "comments": 293,
             "score": 1
           },
           "painTerms": [],
           "spendTerms": [
-            "customer",
-            "paid",
-            "pay",
-            "pricing"
+            "customer"
           ]
         },
         {
           "source": "npm",
           "sourceType": "package",
           "evidenceType": "adoption",
-          "title": "@meiti/healer",
-          "url": "https://www.npmjs.com/package/@meiti/healer",
-          "publishedAt": "2026-12-07T23:56:30.569Z",
+          "title": "browser-ext-agent",
+          "url": "https://www.npmjs.com/package/browser-ext-agent",
+          "publishedAt": "2026-12-15T06:40:11.846Z",
           "metrics": {
             "search": "mcp agent",
-            "score": 13205
+            "score": 13468
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@adaptivemcp/agent",
+          "url": "https://www.npmjs.com/package/@adaptivemcp/agent",
+          "publishedAt": "2026-12-15T04:47:34.886Z",
+          "metrics": {
+            "search": "mcp agent",
+            "score": 13559
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@mcp-use/agent",
+          "url": "https://www.npmjs.com/package/@mcp-use/agent",
+          "publishedAt": "2026-12-14T18:48:08.234Z",
+          "metrics": {
+            "search": "mcp agent",
+            "score": 15133
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "mcp-local-rag",
+          "url": "https://www.npmjs.com/package/mcp-local-rag",
+          "publishedAt": "2026-12-12T01:27:32.141Z",
+          "metrics": {
+            "search": "rag",
+            "score": 26737
           },
           "painTerms": [],
           "spendTerms": []
@@ -699,7 +746,7 @@
           "publishedAt": "2026-12-07T17:33:09.301Z",
           "metrics": {
             "search": "mcp agent",
-            "score": 18300
+            "score": 18012
           },
           "painTerms": [],
           "spendTerms": []
@@ -713,7 +760,7 @@
           "publishedAt": "2026-12-07T14:15:12.801Z",
           "metrics": {
             "search": "mcp agent",
-            "score": 15199
+            "score": 15056
           },
           "painTerms": [],
           "spendTerms": []
@@ -727,35 +774,7 @@
           "publishedAt": "2026-12-07T13:36:43.525Z",
           "metrics": {
             "search": "mcp agent",
-            "score": 13385
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "mcp-local-rag",
-          "url": "https://www.npmjs.com/package/mcp-local-rag",
-          "publishedAt": "2026-12-07T09:29:17.681Z",
-          "metrics": {
-            "search": "rag",
-            "score": 26687
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "@mcp-use/agent",
-          "url": "https://www.npmjs.com/package/@mcp-use/agent",
-          "publishedAt": "2026-12-03T00:08:53.612Z",
-          "metrics": {
-            "search": "mcp agent",
-            "score": 14847
+            "score": 13110
           },
           "painTerms": [],
           "spendTerms": []
@@ -769,7 +788,7 @@
           "publishedAt": "2026-11-27T21:48:20.091Z",
           "metrics": {
             "search": "mcp agent",
-            "score": 14910
+            "score": 15022
           },
           "painTerms": [],
           "spendTerms": []
@@ -783,29 +802,26 @@
           "publishedAt": "2026-11-17T19:01:50.127Z",
           "metrics": {
             "search": "mcp agent",
-            "score": 13753
+            "score": 13744
+          },
+          "painTerms": [],
+          "spendTerms": []
+        }
+      ],
+      "macroContext": [
+        {
+          "source": "FRED",
+          "sourceType": "macro",
+          "evidenceType": "macro",
+          "title": "Initial unemployment claims",
+          "url": "https://fred.stlouisfed.org/series/ICSA",
+          "publishedAt": "2026-12-05T00:00:00.000Z",
+          "metrics": {
+            "value": 193000
           },
           "painTerms": [],
           "spendTerms": []
         },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "@oryne/mcp",
-          "url": "https://www.npmjs.com/package/@oryne/mcp",
-          "publishedAt": "2026-11-12T21:30:51.995Z",
-          "metrics": {
-            "search": "mcp agent",
-            "score": 12785
-          },
-          "painTerms": [],
-          "spendTerms": [
-            "pay"
-          ]
-        }
-      ],
-      "macroContext": [
         {
           "source": "FRED",
           "sourceType": "macro",
@@ -818,19 +834,6 @@
           },
           "painTerms": [],
           "spendTerms": []
-        },
-        {
-          "source": "FRED",
-          "sourceType": "macro",
-          "evidenceType": "macro",
-          "title": "Initial unemployment claims",
-          "url": "https://fred.stlouisfed.org/series/ICSA",
-          "publishedAt": "2026-11-21T00:00:00.000Z",
-          "metrics": {
-            "value": 191000
-          },
-          "painTerms": [],
-          "spendTerms": []
         }
       ],
       "risks": [
@@ -840,11 +843,11 @@
       "sparkline": [
         92,
         97,
-        59,
-        85,
-        110,
-        55,
-        63
+        56,
+        81,
+        105,
+        48,
+        56
       ]
     },
     {
@@ -867,105 +870,48 @@
         "nicheSpecificity": 8,
         "macro": 7
       },
-      "mentionCount": 50,
-      "sourceCount": 4,
-      "whyNow": "50 current evidence items versus prior peak 116 across 4 source types, including 9 pain signals and 6 spend signals.",
+      "mentionCount": 51,
+      "sourceCount": 5,
+      "whyNow": "51 current evidence items versus prior peak 116 across 5 source types, including 8 pain signals and 5 spend signals.",
       "evidence": [
         {
-          "source": "GitHub Issues",
-          "sourceType": "developer-pain",
+          "source": "Hacker News",
+          "sourceType": "discussion",
           "evidenceType": "pain",
-          "title": "Driver Manager programme tracker II — successor to #295 (comment-capped at 2500)",
-          "url": "https://github.com/Treystu/harness/issues/995",
-          "publishedAt": "2026-12-05T07:55:58Z",
+          "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+          "url": "https://news.ycombinator.com/item?id=50891739",
+          "publishedAt": "2026-12-14T15:50:47.000Z",
           "metrics": {
-            "comments": 1302,
-            "score": 1
-          },
-          "painTerms": [
-            "manual",
-            "mess"
-          ],
-          "spendTerms": []
-        },
-        {
-          "source": "GitHub Issues",
-          "sourceType": "developer-pain",
-          "evidenceType": "pain",
-          "title": "[EXP] Sovereign configured-actor harness crossover on TrueNAS and Big Mac",
-          "url": "https://github.com/SemperSupra/model-spelunker/issues/139",
-          "publishedAt": "2026-10-07T14:31:18Z",
-          "metrics": {
-            "comments": 300,
-            "score": 1
-          },
-          "painTerms": [
-            "bug"
-          ],
-          "spendTerms": [
-            "budget",
-            "contract"
-          ]
-        },
-        {
-          "source": "GitHub Issues",
-          "sourceType": "developer-pain",
-          "evidenceType": "pain",
-          "title": "[RFC][FEATURE] Generic OAuth 2.0 client authentication for `http` connectors",
-          "url": "https://github.com/opensearch-project/ml-commons/issues/5171",
-          "publishedAt": "2026-10-30T07:52:07Z",
-          "metrics": {
-            "comments": 5,
-            "score": 1
-          },
-          "painTerms": [
-            "confusing",
-            "hard",
-            "mess",
-            "missing",
-            "problem"
-          ],
-          "spendTerms": [
-            "budget",
-            "customer",
-            "enterprise",
-            "pay",
-            "sales",
-            "vendor"
-          ]
-        },
-        {
-          "source": "GitHub Issues",
-          "sourceType": "developer-pain",
-          "evidenceType": "pain",
-          "title": "Granite 3.3 output processor returns wrong citation spans when the response has more than one citation",
-          "url": "https://github.com/ibm-granite/granite-common/issues/156",
-          "publishedAt": "2026-12-07T23:06:09Z",
-          "metrics": {
-            "comments": 1,
-            "score": 1
-          },
-          "painTerms": [
-            "mess",
-            "problem"
-          ],
-          "spendTerms": []
-        },
-        {
-          "source": "GitHub Issues",
-          "sourceType": "developer-pain",
-          "evidenceType": "pain",
-          "title": "Validate Auth0 sign-in with a real account",
-          "url": "https://github.com/Rullst/Rullst/issues/806",
-          "publishedAt": "2026-11-21T22:06:19Z",
-          "metrics": {
-            "comments": 0,
-            "score": 1
+            "score": 71,
+            "comments": 42,
+            "rank": 31
           },
           "painTerms": [
             "bug",
-            "confusing",
-            "missing"
+            "hard",
+            "mess"
+          ],
+          "spendTerms": [
+            "compliance",
+            "customer",
+            "pay",
+            "revenue"
+          ]
+        },
+        {
+          "source": "Hacker News",
+          "sourceType": "discussion",
+          "evidenceType": "pain",
+          "title": "How do cryptographic algorithms get broken? – Lessons from MD4 and MD5",
+          "url": "https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html",
+          "publishedAt": "2026-12-10T22:46:59.000Z",
+          "metrics": {
+            "score": 55,
+            "comments": 33,
+            "rank": 74
+          },
+          "painTerms": [
+            "broken"
           ],
           "spendTerms": []
         },
@@ -973,18 +919,47 @@
           "source": "GitHub Issues",
           "sourceType": "developer-pain",
           "evidenceType": "pain",
-          "title": "Auth leftovers: login CSRF, PUBLIC_AUTH0_DOMAIN format, session cleanup",
-          "url": "https://github.com/flocko-motion/schemaf/issues/51",
-          "publishedAt": "2026-11-20T08:08:41Z",
+          "title": "Improve (or eliminate) the wait time on `/login` route after successfully logging in with auth0",
+          "url": "https://github.com/ConservationMetrics/gc-explorer/issues/176",
+          "publishedAt": "2025-09-02T15:45:42Z",
+          "metrics": {
+            "comments": 3,
+            "score": 1
+          },
+          "painTerms": [
+            "annoying",
+            "confusing"
+          ],
+          "spendTerms": []
+        },
+        {
+          "source": "GitHub Issues",
+          "sourceType": "developer-pain",
+          "evidenceType": "pain",
+          "title": "Spec: fine-grained authorization with Auth0 FGA",
+          "url": "https://github.com/recipher/poc/issues/349",
+          "publishedAt": "2026-12-08T21:35:48Z",
           "metrics": {
             "comments": 0,
             "score": 1
           },
           "painTerms": [
+            "broken",
+            "bug",
             "confusing",
-            "mess"
+            "hard",
+            "manual",
+            "missing",
+            "problem",
+            "slow"
           ],
-          "spendTerms": []
+          "spendTerms": [
+            "buy",
+            "contract",
+            "enterprise",
+            "revenue",
+            "vendor"
+          ]
         },
         {
           "source": "GitHub Issues",
@@ -1009,13 +984,13 @@
           "source": "Hacker News",
           "sourceType": "discussion",
           "evidenceType": "attention",
-          "title": "The bitter lesson for agent memory",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-          "publishedAt": "2026-12-06T00:06:28.000Z",
+          "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+          "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+          "publishedAt": "2026-12-14T16:45:03.000Z",
           "metrics": {
-            "score": 699,
-            "comments": 206,
-            "rank": 67
+            "score": 116,
+            "comments": 94,
+            "rank": 40
           },
           "painTerms": [],
           "spendTerms": []
@@ -1024,26 +999,54 @@
           "source": "npm",
           "sourceType": "package",
           "evidenceType": "adoption",
-          "title": "@boxyhq/saml20",
-          "url": "https://www.npmjs.com/package/@boxyhq/saml20",
-          "publishedAt": "2026-12-06T21:10:21.565Z",
-          "metrics": {
-            "search": "saml",
-            "score": 42003
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "@pulumi/auth0",
-          "url": "https://www.npmjs.com/package/@pulumi/auth0",
-          "publishedAt": "2026-12-04T03:38:49.859Z",
+          "title": "@auth0/auth0-server-js",
+          "url": "https://www.npmjs.com/package/@auth0/auth0-server-js",
+          "publishedAt": "2026-12-14T13:45:51.337Z",
           "metrics": {
             "search": "auth0",
-            "score": 43092
+            "score": 43012
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@authhero/saml",
+          "url": "https://www.npmjs.com/package/@authhero/saml",
+          "publishedAt": "2026-12-14T13:03:58.390Z",
+          "metrics": {
+            "search": "saml",
+            "score": 33469
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@auth0/auth0-auth-js",
+          "url": "https://www.npmjs.com/package/@auth0/auth0-auth-js",
+          "publishedAt": "2026-12-14T12:19:43.704Z",
+          "metrics": {
+            "search": "auth0",
+            "score": 62206
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@tachybase/plugin-auth-saml",
+          "url": "https://www.npmjs.com/package/@tachybase/plugin-auth-saml",
+          "publishedAt": "2026-12-14T10:59:24.687Z",
+          "metrics": {
+            "search": "saml",
+            "score": 31498
           },
           "painTerms": [],
           "spendTerms": []
@@ -1051,48 +1054,55 @@
       ],
       "spendSignals": [
         {
-          "source": "GitHub Issues",
-          "sourceType": "developer-pain",
+          "source": "Hacker News",
+          "sourceType": "discussion",
           "evidenceType": "pain",
-          "title": "[EXP] Sovereign configured-actor harness crossover on TrueNAS and Big Mac",
-          "url": "https://github.com/SemperSupra/model-spelunker/issues/139",
-          "publishedAt": "2026-10-07T14:31:18Z",
+          "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+          "url": "https://news.ycombinator.com/item?id=50891739",
+          "publishedAt": "2026-12-14T15:50:47.000Z",
           "metrics": {
-            "comments": 300,
-            "score": 1
+            "score": 71,
+            "comments": 42,
+            "rank": 31
           },
           "painTerms": [
-            "bug"
+            "bug",
+            "hard",
+            "mess"
           ],
           "spendTerms": [
-            "budget",
-            "contract"
+            "compliance",
+            "customer",
+            "pay",
+            "revenue"
           ]
         },
         {
           "source": "GitHub Issues",
           "sourceType": "developer-pain",
           "evidenceType": "pain",
-          "title": "[RFC][FEATURE] Generic OAuth 2.0 client authentication for `http` connectors",
-          "url": "https://github.com/opensearch-project/ml-commons/issues/5171",
-          "publishedAt": "2026-10-30T07:52:07Z",
+          "title": "Spec: fine-grained authorization with Auth0 FGA",
+          "url": "https://github.com/recipher/poc/issues/349",
+          "publishedAt": "2026-12-08T21:35:48Z",
           "metrics": {
-            "comments": 5,
+            "comments": 0,
             "score": 1
           },
           "painTerms": [
+            "broken",
+            "bug",
             "confusing",
             "hard",
-            "mess",
+            "manual",
             "missing",
-            "problem"
+            "problem",
+            "slow"
           ],
           "spendTerms": [
-            "budget",
-            "customer",
+            "buy",
+            "contract",
             "enterprise",
-            "pay",
-            "sales",
+            "revenue",
             "vendor"
           ]
         },
@@ -1119,68 +1129,12 @@
           "source": "npm",
           "sourceType": "package",
           "evidenceType": "adoption",
-          "title": "@boxyhq/saml20",
-          "url": "https://www.npmjs.com/package/@boxyhq/saml20",
-          "publishedAt": "2026-12-06T21:10:21.565Z",
-          "metrics": {
-            "search": "saml",
-            "score": 42003
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "@pulumi/auth0",
-          "url": "https://www.npmjs.com/package/@pulumi/auth0",
-          "publishedAt": "2026-12-04T03:38:49.859Z",
+          "title": "@auth0/auth0-server-js",
+          "url": "https://www.npmjs.com/package/@auth0/auth0-server-js",
+          "publishedAt": "2026-12-14T13:45:51.337Z",
           "metrics": {
             "search": "auth0",
-            "score": 43092
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "auth0-deploy-cli",
-          "url": "https://www.npmjs.com/package/auth0-deploy-cli",
-          "publishedAt": "2026-12-02T13:02:38.712Z",
-          "metrics": {
-            "search": "auth0",
-            "score": 41396
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "@auth0/auth0-vue",
-          "url": "https://www.npmjs.com/package/@auth0/auth0-vue",
-          "publishedAt": "2026-12-02T12:56:55.994Z",
-          "metrics": {
-            "search": "auth0",
-            "score": 44521
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "@auth0/auth0-react",
-          "url": "https://www.npmjs.com/package/@auth0/auth0-react",
-          "publishedAt": "2026-12-01T13:46:30.949Z",
-          "metrics": {
-            "search": "auth0",
-            "score": 59258
+            "score": 43012
           },
           "painTerms": [],
           "spendTerms": []
@@ -1191,10 +1145,10 @@
           "evidenceType": "adoption",
           "title": "@authhero/saml",
           "url": "https://www.npmjs.com/package/@authhero/saml",
-          "publishedAt": "2026-12-01T09:19:50.921Z",
+          "publishedAt": "2026-12-14T13:03:58.390Z",
           "metrics": {
             "search": "saml",
-            "score": 32738
+            "score": 33469
           },
           "painTerms": [],
           "spendTerms": []
@@ -1203,12 +1157,68 @@
           "source": "npm",
           "sourceType": "package",
           "evidenceType": "adoption",
-          "title": "@auth0/auth0-spa-js",
-          "url": "https://www.npmjs.com/package/@auth0/auth0-spa-js",
-          "publishedAt": "2026-12-01T08:33:50.119Z",
+          "title": "@auth0/auth0-auth-js",
+          "url": "https://www.npmjs.com/package/@auth0/auth0-auth-js",
+          "publishedAt": "2026-12-14T12:19:43.704Z",
           "metrics": {
             "search": "auth0",
-            "score": 54760
+            "score": 62206
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@tachybase/plugin-auth-saml",
+          "url": "https://www.npmjs.com/package/@tachybase/plugin-auth-saml",
+          "publishedAt": "2026-12-14T10:59:24.687Z",
+          "metrics": {
+            "search": "saml",
+            "score": 31498
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@boxyhq/saml20",
+          "url": "https://www.npmjs.com/package/@boxyhq/saml20",
+          "publishedAt": "2026-12-10T11:11:13.675Z",
+          "metrics": {
+            "search": "saml",
+            "score": 41954
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "auth0",
+          "url": "https://www.npmjs.com/package/auth0",
+          "publishedAt": "2026-12-09T13:32:40.664Z",
+          "metrics": {
+            "search": "auth0",
+            "score": 225650
+          },
+          "painTerms": [],
+          "spendTerms": []
+        },
+        {
+          "source": "npm",
+          "sourceType": "package",
+          "evidenceType": "adoption",
+          "title": "@auth0/nextjs-auth0",
+          "url": "https://www.npmjs.com/package/@auth0/nextjs-auth0",
+          "publishedAt": "2026-12-09T09:36:49.009Z",
+          "metrics": {
+            "search": "auth0",
+            "score": 64078
           },
           "painTerms": [],
           "spendTerms": []
@@ -1221,9 +1231,9 @@
           "evidenceType": "macro",
           "title": "Initial unemployment claims",
           "url": "https://fred.stlouisfed.org/series/ICSA",
-          "publishedAt": "2026-11-28T00:00:00.000Z",
+          "publishedAt": "2026-12-05T00:00:00.000Z",
           "metrics": {
-            "value": 181000
+            "value": 193000
           },
           "painTerms": [],
           "spendTerms": []
@@ -1234,9 +1244,9 @@
           "evidenceType": "macro",
           "title": "Initial unemployment claims",
           "url": "https://fred.stlouisfed.org/series/ICSA",
-          "publishedAt": "2026-11-21T00:00:00.000Z",
+          "publishedAt": "2026-11-28T00:00:00.000Z",
           "metrics": {
-            "value": 191000
+            "value": 181000
           },
           "painTerms": [],
           "spendTerms": []
@@ -1250,11 +1260,11 @@
       "sparkline": [
         116,
         122,
-        66,
-        96,
+        67,
+        97,
         125,
-        50,
-        58
+        51,
+        59
       ]
     },
     {
@@ -1277,34 +1287,10 @@
         "nicheSpecificity": 8,
         "macro": 7
       },
-      "mentionCount": 41,
+      "mentionCount": 43,
       "sourceCount": 4,
-      "whyNow": "41 current evidence items versus prior peak 65 across 4 source types, including 10 pain signals and 16 spend signals.",
+      "whyNow": "43 current evidence items versus prior peak 65 across 4 source types, including 12 pain signals and 18 spend signals.",
       "evidence": [
-        {
-          "source": "GitHub Issues",
-          "sourceType": "developer-pain",
-          "evidenceType": "pain",
-          "title": "Draft plans and placeholder Stripe billing (test mode)",
-          "url": "https://github.com/ideaSquared/adopt-dont-shop/issues/2354",
-          "publishedAt": "2026-12-05T17:35:33Z",
-          "metrics": {
-            "comments": 3,
-            "score": 1
-          },
-          "painTerms": [
-            "manual"
-          ],
-          "spendTerms": [
-            "contract",
-            "customer",
-            "invoice",
-            "paid",
-            "pay",
-            "pricing",
-            "subscription"
-          ]
-        },
         {
           "source": "GitHub Issues",
           "sourceType": "developer-pain",
@@ -1313,7 +1299,7 @@
           "url": "https://github.com/steipete/CodexBar/issues/5167",
           "publishedAt": "2026-11-23T18:29:20Z",
           "metrics": {
-            "comments": 3,
+            "comments": 5,
             "score": 1
           },
           "painTerms": [
@@ -1328,21 +1314,111 @@
           "source": "GitHub Issues",
           "sourceType": "developer-pain",
           "evidenceType": "pain",
-          "title": "Auto-renewal: Stripe usage-based billing, card validation and renewal notifications (Stripe & Razorpay)",
-          "url": "https://github.com/faveosuite/faveo-invoicing-community/issues/4431",
-          "publishedAt": "2026-12-04T10:36:49Z",
+          "title": "[billing] Usage-based billing: free monthly allowance + prepaid balance",
+          "url": "https://github.com/LittleLittleCloud/agent-space/issues/121",
+          "publishedAt": "2026-12-15T06:48:02Z",
+          "metrics": {
+            "comments": 2,
+            "score": 1
+          },
+          "painTerms": [
+            "hard"
+          ],
+          "spendTerms": [
+            "paid",
+            "pay",
+            "pricing",
+            "subscription"
+          ]
+        },
+        {
+          "source": "GitHub Issues",
+          "sourceType": "developer-pain",
+          "evidenceType": "pain",
+          "title": "Stripe plugin: per-seat and usage-based billing for organizations",
+          "url": "https://github.com/MUKE-coder/grit/issues/250",
+          "publishedAt": "2026-11-21T18:57:45Z",
+          "metrics": {
+            "comments": 2,
+            "score": 1
+          },
+          "painTerms": [],
+          "spendTerms": [
+            "customer",
+            "pay",
+            "pricing",
+            "subscription"
+          ]
+        },
+        {
+          "source": "GitHub Issues",
+          "sourceType": "developer-pain",
+          "evidenceType": "pain",
+          "title": "[EE] Add user subscriptions and Stripe payments for Personal Edition",
+          "url": "https://github.com/oneprolabs/hyperfilelens/issues/1574",
+          "publishedAt": "2026-11-19T02:51:19Z",
+          "metrics": {
+            "comments": 2,
+            "score": 1
+          },
+          "painTerms": [
+            "mess"
+          ],
+          "spendTerms": [
+            "customer",
+            "enterprise",
+            "pay",
+            "pricing",
+            "renewal",
+            "subscription"
+          ]
+        },
+        {
+          "source": "GitHub Issues",
+          "sourceType": "developer-pain",
+          "evidenceType": "pain",
+          "title": "[BE] Stripe adapter for the BillingProvider port (owner must choose Stripe and provide test keys)",
+          "url": "https://github.com/Eximflow/eximflow-backend/issues/303",
+          "publishedAt": "2026-12-02T22:30:40Z",
+          "metrics": {
+            "comments": 1,
+            "score": 1
+          },
+          "painTerms": [
+            "hard",
+            "mess",
+            "missing"
+          ],
+          "spendTerms": [
+            "contract",
+            "customer",
+            "invoice",
+            "paid",
+            "pay",
+            "subscription",
+            "vendor"
+          ]
+        },
+        {
+          "source": "GitHub Issues",
+          "sourceType": "developer-pain",
+          "evidenceType": "pain",
+          "title": "[provider-rules] Stripe: pages changed",
+          "url": "https://github.com/kjmersland-wq/merqli/issues/7",
+          "publishedAt": "2026-12-14T05:11:13Z",
           "metrics": {
             "comments": 0,
             "score": 1
           },
-          "painTerms": [
-            "manual"
-          ],
+          "painTerms": [],
           "spendTerms": [
+            "compliance",
             "customer",
             "invoice",
+            "paid",
             "pay",
-            "renewal",
+            "pricing",
+            "sales",
             "subscription"
           ]
         },
@@ -1372,42 +1448,18 @@
         {
           "source": "GitHub Issues",
           "sourceType": "developer-pain",
-          "evidenceType": "pain",
-          "title": "Overage billing: report metered usage to Stripe",
-          "url": "https://github.com/hqorgs/mapshq/issues/79",
-          "publishedAt": "2026-12-01T21:59:46Z",
-          "metrics": {
-            "comments": 0,
-            "score": 1
-          },
-          "painTerms": [
-            "workaround"
-          ],
-          "spendTerms": [
-            "customer",
-            "invoice",
-            "paid",
-            "pay"
-          ]
-        },
-        {
-          "source": "GitHub Issues",
-          "sourceType": "developer-pain",
           "evidenceType": "spend",
-          "title": "[PAYMENT-V1-E6-05] Spike: Stripe Billing APIs",
-          "url": "https://github.com/founder2863/01scale.com/issues/191",
-          "publishedAt": "2026-11-26T15:13:50Z",
+          "title": "Polar metered billing integration (sandbox only)",
+          "url": "https://github.com/getsfumato/empireo/issues/51",
+          "publishedAt": "2026-12-11T14:30:07Z",
           "metrics": {
-            "comments": 0,
+            "comments": 1,
             "score": 1
           },
           "painTerms": [],
           "spendTerms": [
-            "contract",
             "customer",
-            "paid",
-            "pay",
-            "pricing",
+            "invoice",
             "subscription"
           ]
         },
@@ -1417,10 +1469,10 @@
           "evidenceType": "adoption",
           "title": "@aws-sdk/client-marketplace-metering",
           "url": "https://www.npmjs.com/package/@aws-sdk/client-marketplace-metering",
-          "publishedAt": "2026-12-07T19:44:57.821Z",
+          "publishedAt": "2026-12-14T19:57:05.849Z",
           "metrics": {
             "search": "stripe metering",
-            "score": 9849
+            "score": 9831
           },
           "painTerms": [],
           "spendTerms": []
@@ -1429,43 +1481,17 @@
           "source": "npm",
           "sourceType": "package",
           "evidenceType": "adoption",
-          "title": "@better-auth/stripe",
-          "url": "https://www.npmjs.com/package/@better-auth/stripe",
-          "publishedAt": "2026-12-07T09:44:18.355Z",
+          "title": "@payloadcms/plugin-stripe",
+          "url": "https://www.npmjs.com/package/@payloadcms/plugin-stripe",
+          "publishedAt": "2026-12-10T20:31:27.320Z",
           "metrics": {
             "search": "stripe metering",
-            "score": 8843
+            "score": 6981
           },
           "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "expo-speech-recognition",
-          "url": "https://www.npmjs.com/package/expo-speech-recognition",
-          "publishedAt": "2026-12-06T04:06:18.383Z",
-          "metrics": {
-            "search": "stripe metering",
-            "score": 8797
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "@agentic-kit/metering",
-          "url": "https://www.npmjs.com/package/@agentic-kit/metering",
-          "publishedAt": "2026-12-04T23:46:35.032Z",
-          "metrics": {
-            "search": "stripe metering",
-            "score": 7139
-          },
-          "painTerms": [],
-          "spendTerms": []
+          "spendTerms": [
+            "pay"
+          ]
         }
       ],
       "spendSignals": [
@@ -1473,35 +1499,11 @@
           "source": "GitHub Issues",
           "sourceType": "developer-pain",
           "evidenceType": "pain",
-          "title": "Draft plans and placeholder Stripe billing (test mode)",
-          "url": "https://github.com/ideaSquared/adopt-dont-shop/issues/2354",
-          "publishedAt": "2026-12-05T17:35:33Z",
-          "metrics": {
-            "comments": 3,
-            "score": 1
-          },
-          "painTerms": [
-            "manual"
-          ],
-          "spendTerms": [
-            "contract",
-            "customer",
-            "invoice",
-            "paid",
-            "pay",
-            "pricing",
-            "subscription"
-          ]
-        },
-        {
-          "source": "GitHub Issues",
-          "sourceType": "developer-pain",
-          "evidenceType": "pain",
           "title": "Perplexity: API-platform credits not read; /rest/billing/credits returns 404 no_ubb_customer for API-only accounts",
           "url": "https://github.com/steipete/CodexBar/issues/5167",
           "publishedAt": "2026-11-23T18:29:20Z",
           "metrics": {
-            "comments": 3,
+            "comments": 5,
             "score": 1
           },
           "painTerms": [
@@ -1516,21 +1518,111 @@
           "source": "GitHub Issues",
           "sourceType": "developer-pain",
           "evidenceType": "pain",
-          "title": "Auto-renewal: Stripe usage-based billing, card validation and renewal notifications (Stripe & Razorpay)",
-          "url": "https://github.com/faveosuite/faveo-invoicing-community/issues/4431",
-          "publishedAt": "2026-12-04T10:36:49Z",
+          "title": "[billing] Usage-based billing: free monthly allowance + prepaid balance",
+          "url": "https://github.com/LittleLittleCloud/agent-space/issues/121",
+          "publishedAt": "2026-12-15T06:48:02Z",
+          "metrics": {
+            "comments": 2,
+            "score": 1
+          },
+          "painTerms": [
+            "hard"
+          ],
+          "spendTerms": [
+            "paid",
+            "pay",
+            "pricing",
+            "subscription"
+          ]
+        },
+        {
+          "source": "GitHub Issues",
+          "sourceType": "developer-pain",
+          "evidenceType": "pain",
+          "title": "Stripe plugin: per-seat and usage-based billing for organizations",
+          "url": "https://github.com/MUKE-coder/grit/issues/250",
+          "publishedAt": "2026-11-21T18:57:45Z",
+          "metrics": {
+            "comments": 2,
+            "score": 1
+          },
+          "painTerms": [],
+          "spendTerms": [
+            "customer",
+            "pay",
+            "pricing",
+            "subscription"
+          ]
+        },
+        {
+          "source": "GitHub Issues",
+          "sourceType": "developer-pain",
+          "evidenceType": "pain",
+          "title": "[EE] Add user subscriptions and Stripe payments for Personal Edition",
+          "url": "https://github.com/oneprolabs/hyperfilelens/issues/1574",
+          "publishedAt": "2026-11-19T02:51:19Z",
+          "metrics": {
+            "comments": 2,
+            "score": 1
+          },
+          "painTerms": [
+            "mess"
+          ],
+          "spendTerms": [
+            "customer",
+            "enterprise",
+            "pay",
+            "pricing",
+            "renewal",
+            "subscription"
+          ]
+        },
+        {
+          "source": "GitHub Issues",
+          "sourceType": "developer-pain",
+          "evidenceType": "pain",
+          "title": "[BE] Stripe adapter for the BillingProvider port (owner must choose Stripe and provide test keys)",
+          "url": "https://github.com/Eximflow/eximflow-backend/issues/303",
+          "publishedAt": "2026-12-02T22:30:40Z",
+          "metrics": {
+            "comments": 1,
+            "score": 1
+          },
+          "painTerms": [
+            "hard",
+            "mess",
+            "missing"
+          ],
+          "spendTerms": [
+            "contract",
+            "customer",
+            "invoice",
+            "paid",
+            "pay",
+            "subscription",
+            "vendor"
+          ]
+        },
+        {
+          "source": "GitHub Issues",
+          "sourceType": "developer-pain",
+          "evidenceType": "pain",
+          "title": "[provider-rules] Stripe: pages changed",
+          "url": "https://github.com/kjmersland-wq/merqli/issues/7",
+          "publishedAt": "2026-12-14T05:11:13Z",
           "metrics": {
             "comments": 0,
             "score": 1
           },
-          "painTerms": [
-            "manual"
-          ],
+          "painTerms": [],
           "spendTerms": [
+            "compliance",
             "customer",
             "invoice",
+            "paid",
             "pay",
-            "renewal",
+            "pricing",
+            "sales",
             "subscription"
           ]
         },
@@ -1560,42 +1652,18 @@
         {
           "source": "GitHub Issues",
           "sourceType": "developer-pain",
-          "evidenceType": "pain",
-          "title": "Overage billing: report metered usage to Stripe",
-          "url": "https://github.com/hqorgs/mapshq/issues/79",
-          "publishedAt": "2026-12-01T21:59:46Z",
-          "metrics": {
-            "comments": 0,
-            "score": 1
-          },
-          "painTerms": [
-            "workaround"
-          ],
-          "spendTerms": [
-            "customer",
-            "invoice",
-            "paid",
-            "pay"
-          ]
-        },
-        {
-          "source": "GitHub Issues",
-          "sourceType": "developer-pain",
           "evidenceType": "spend",
-          "title": "[PAYMENT-V1-E6-05] Spike: Stripe Billing APIs",
-          "url": "https://github.com/founder2863/01scale.com/issues/191",
-          "publishedAt": "2026-11-26T15:13:50Z",
+          "title": "Polar metered billing integration (sandbox only)",
+          "url": "https://github.com/getsfumato/empireo/issues/51",
+          "publishedAt": "2026-12-11T14:30:07Z",
           "metrics": {
-            "comments": 0,
+            "comments": 1,
             "score": 1
           },
           "painTerms": [],
           "spendTerms": [
-            "contract",
             "customer",
-            "paid",
-            "pay",
-            "pricing",
+            "invoice",
             "subscription"
           ]
         },
@@ -1605,10 +1673,10 @@
           "evidenceType": "adoption",
           "title": "@aws-sdk/client-marketplace-metering",
           "url": "https://www.npmjs.com/package/@aws-sdk/client-marketplace-metering",
-          "publishedAt": "2026-12-07T19:44:57.821Z",
+          "publishedAt": "2026-12-14T19:57:05.849Z",
           "metrics": {
             "search": "stripe metering",
-            "score": 9849
+            "score": 9831
           },
           "painTerms": [],
           "spendTerms": []
@@ -1617,43 +1685,17 @@
           "source": "npm",
           "sourceType": "package",
           "evidenceType": "adoption",
-          "title": "@better-auth/stripe",
-          "url": "https://www.npmjs.com/package/@better-auth/stripe",
-          "publishedAt": "2026-12-07T09:44:18.355Z",
+          "title": "@payloadcms/plugin-stripe",
+          "url": "https://www.npmjs.com/package/@payloadcms/plugin-stripe",
+          "publishedAt": "2026-12-10T20:31:27.320Z",
           "metrics": {
             "search": "stripe metering",
-            "score": 8843
+            "score": 6981
           },
           "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "expo-speech-recognition",
-          "url": "https://www.npmjs.com/package/expo-speech-recognition",
-          "publishedAt": "2026-12-06T04:06:18.383Z",
-          "metrics": {
-            "search": "stripe metering",
-            "score": 8797
-          },
-          "painTerms": [],
-          "spendTerms": []
-        },
-        {
-          "source": "npm",
-          "sourceType": "package",
-          "evidenceType": "adoption",
-          "title": "@agentic-kit/metering",
-          "url": "https://www.npmjs.com/package/@agentic-kit/metering",
-          "publishedAt": "2026-12-04T23:46:35.032Z",
-          "metrics": {
-            "search": "stripe metering",
-            "score": 7139
-          },
-          "painTerms": [],
-          "spendTerms": []
+          "spendTerms": [
+            "pay"
+          ]
         }
       ],
       "macroContext": [
@@ -1711,11 +1753,11 @@
       "sparkline": [
         65,
         68,
-        42,
-        61,
-        80,
-        41,
-        49
+        43,
+        63,
+        81,
+        43,
+        51
       ]
     }
   ]
